@@ -2,11 +2,9 @@
 node_modules/
 
 # logs
-logs
 *.log
-npm-debug.log*
 
-# environment variables
+# env files
 .env
 
 # build files
@@ -17,11 +15,8 @@ build/
 .DS_Store
 Thumbs.db
 
-# uploads (IMPORTANT)
-backend/uploads/
+# uploads
+Backend/uploads/
 
-# package lock (optional)
-package-lock.json
-
-# Vite cache
+# vite cache
 .vite/
