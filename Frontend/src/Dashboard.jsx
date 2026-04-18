@@ -15,7 +15,7 @@ function Dashboard({ username, roomId }) {
   const [files, setFiles] = useState([]);
 
   useEffect(() => {
-    socketRef.current = io("http://localhost:5000");
+    socketRef.current = io("https://sync-backend-0yij.onrender.com");
 
     socketRef.current.emit("join", { roomId, username });
 
@@ -62,7 +62,7 @@ function Dashboard({ username, roomId }) {
     const formData = new FormData();
     formData.append("file", file);
 
-    const res = await fetch("http://localhost:5000/upload", {
+    const res = await fetch("https://sync-backend-0yij.onrender.com/upload", {
       method: "POST",
       body: formData,
     });
