@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* JOIN UI */
+.join-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2563eb, #1e293b);
+}
+
+.join-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.join-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.join-box button {
+  width: 100%;
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: flex;
+}
+
+.sidebar {
+  width: 250px;
+  background: #0f172a;
+  color: white;
+  padding: 15px;
+}
+
+.main {
+  flex: 1;
+  padding: 15px;
+}
+
+.editor {
+  background: white;
+  margin: 10px 0;
+}
+
+.ql-container {
+  height: 200px;
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+}
+
+.card {
+  background: #eee;
+  padding: 10px;
+}

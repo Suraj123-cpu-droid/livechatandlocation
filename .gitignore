@@ -1,0 +1,27 @@
+# node modules
+node_modules/
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# environment variables
+.env
+
+# build files
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# uploads (IMPORTANT)
+backend/uploads/
+
+# package lock (optional)
+package-lock.json
+
+# Vite cache
+.vite/
